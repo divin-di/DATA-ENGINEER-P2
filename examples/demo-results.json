@@ -1,0 +1,66 @@
+{
+  "transactions_requested": 5000,
+  "seed": 42,
+  "runs": [
+    {
+      "delivery": "initial",
+      "status": "SUCCESS",
+      "files_loaded": 2,
+      "files_skipped": 0,
+      "input_rows": 10004,
+      "accepted_rows": 9751,
+      "duplicate_rows": 250,
+      "rejected_rows": 3,
+      "impacted_transactions": 5001,
+      "elapsed_seconds": 2.17,
+      "reconciliation": {
+        "AMOUNT_MISMATCH": 250,
+        "CURRENCY_MISMATCH": 250,
+        "MATCHED": 4250,
+        "MISSING_LEDGER": 250,
+        "ORPHAN_LEDGER": 1
+      }
+    },
+    {
+      "delivery": "corrections",
+      "status": "SUCCESS",
+      "files_loaded": 2,
+      "files_skipped": 0,
+      "input_rows": 1250,
+      "accepted_rows": 1250,
+      "duplicate_rows": 0,
+      "rejected_rows": 0,
+      "impacted_transactions": 1000,
+      "elapsed_seconds": 0.473,
+      "reconciliation": {
+        "CURRENCY_MISMATCH": 250,
+        "MATCHED": 4500,
+        "ORPHAN_LEDGER": 1
+      }
+    },
+    {
+      "delivery": "corrections",
+      "status": "SUCCESS",
+      "files_loaded": 0,
+      "files_skipped": 2,
+      "input_rows": 0,
+      "accepted_rows": 0,
+      "duplicate_rows": 0,
+      "rejected_rows": 0,
+      "impacted_transactions": 0,
+      "elapsed_seconds": 0.012,
+      "reconciliation": {
+        "CURRENCY_MISMATCH": 250,
+        "MATCHED": 4500,
+        "ORPHAN_LEDGER": 1
+      }
+    }
+  ],
+  "replay_preserved_gold": true,
+  "quarantine": {
+    "EVENT_ID_CONFLICT": 1,
+    "INVALID_AMOUNT": 1,
+    "INVALID_JSON": 1
+  },
+  "row_conservation": true
+}
